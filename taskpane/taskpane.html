@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Email Signature</title>
+  <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1.1/hosted/office.js"></script>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; margin: 10px; color: #222; }
+    label { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
+    label span { width: 90px; }
+    input[type=text], select { flex: 1; padding: 4px; }
+    .preview { border: 1px solid #ccc; padding: 8px; margin: 6px 0 12px; overflow-x: auto; }
+    button { background: #003366; color: #fff; border: 0; padding: 6px 10px; margin: 4px 4px 4px 0; cursor: pointer; }
+    #status { margin-top: 8px; white-space: pre-line; }
+  </style>
+</head>
+<body>
+  <label><input type="checkbox" id="useName" checked><span>Name</span><input type="text" id="name"></label>
+  <label><input type="checkbox" id="useTitle" checked><span>Job title</span><input type="text" id="title"></label>
+  <label><input type="checkbox" id="useDept" checked><span>Department</span><input type="text" id="dept"></label>
+  <label><input type="checkbox" id="useEmail" checked><span>Email</span><input type="text" id="email"></label>
+  <label><input type="checkbox" id="usePhone" checked><span>Telephone (T)</span><input type="text" id="phone"></label>
+  <label><input type="checkbox" id="useMobile"><span>Mobile (M)</span><input type="text" id="mobile"></label>
+  <label><span>Location</span><select id="location"></select></label>
+
+  <b>New emails (long)</b>
+  <div class="preview" id="longPreview"></div>
+  <b>Replies and forwards (short)</b>
+  <div class="preview" id="shortPreview"></div>
+
+  <button id="save">Save for new emails</button>
+  <button id="insert">Insert into this message</button>
+  <div id="status"></div>
+
+  <script type="text/javascript" src="taskpane.js"></script>
+</body>
+</html>
