@@ -49,7 +49,7 @@ function refresh() {
 function showLastRun(prefix) {
   var run = Office.context.roamingSettings.get(RUN_KEY);
   $("status").textContent = (prefix ? prefix + "\n" : "") + "Auto-insert check: " +
-    (run ? "last ran " + new Date(run.at).toLocaleString() + " (" + run.platform + ")" : "never run yet.");
+    (run ? "last ran " + new Date(run.at).toLocaleString() + " (" + run.platform + ")" + (run.result ? " - " + run.result : "") : "never run yet.");
 }
 
 function save() {
