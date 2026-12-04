@@ -8,7 +8,8 @@ var RUN_KEY = "capitecLastAutoRun";
 var FORM_KEY = "capitecSignatureForm";
 
 var HOST = new URL("..", window.location.href).href;          // site root, e.g. https://host/
-var LOGO_URL = HOST + "assets/logo.png";
+var LOGO_URL = HOST + "assets/logo.png";   // replace assets/logo.png with Capitec's logo (same file name)
+var LOGO_WIDTH = 240;                         // logo width in pixels; height scales automatically
 
 // Used only if campuses.json cannot be loaded.
 var CAMPUSES = [
@@ -85,10 +86,17 @@ function buildLong() {
   if (val("email"))  s += esc(val("email")) + "<br>";
   if (val("phone"))  s += "<b>T</b> " + esc(val("phone")) + "<br>";
   if (val("mobile")) s += "<b>M</b> " + esc(val("mobile")) + "<br>";
-  s += '<table cellpadding="0" cellspacing="0" width="600" style="margin-top:8px;background:#f2f2f2;border-collapse:collapse"><tr>' +
-       '<td style="padding:10px" valign="middle"><img src="' + LOGO_URL + '" alt="Capitec" width="240"></td>' +
-       '<td style="padding:10px;font-family:Arial,sans-serif;font-size:7pt;color:#333;text-align:right" valign="middle">' + campusBlock(c) + "</td>" +
-       "</tr></table></div>";
+  // Full-width banner: logo on the far left, GPS and address on the far right. Stretches with the message window.
+  s += '<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" ' +
+         'style="width:100%;margin-top:8px;background:#f2f2f2;border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0">' +
+       '<tr>' +
+         '<td align="left" valign="middle" style="padding:12px 16px;text-align:left">' +
+           '<img src="' + LOGO_URL + '" alt="Capitec" width="' + LOGO_WIDTH + '" style="display:block;width:' + LOGO_WIDTH + 'px;max-width:100%;height:auto;border:0">' +
+         '</td>' +
+         '<td align="right" valign="middle" style="padding:12px 16px;text-align:right;font-family:Arial,sans-serif;font-size:7pt;line-height:1.5;color:#333;white-space:nowrap">' +
+           campusBlock(c) +
+         '</td>' +
+       '</tr></table></div>';
   return s;
 }
 
