@@ -13,7 +13,7 @@
 
 var SIG_KEY = "capitecSignature";
 var RUN_KEY = "capitecLastAutoRun";
-var DEBUG_INFOBAR = true;   // set to false once testing is finished
+var DEBUG_INFOBAR = false;   // set to false once testing is finished
 
 function log(msg, obj) {
   try { console.log("[EmailSignature] " + msg, obj === undefined ? "" : obj); } catch (e) {}
