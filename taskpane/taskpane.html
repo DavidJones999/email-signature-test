@@ -15,6 +15,8 @@
   </style>
 </head>
 <body>
+  <h1 style="font-size:16px;margin:0 0 8px;color:#003972">Your email signature</h1>
+  <p>Your details are filled in from your profile. Tick the fields you want to publish, choose your location, then save.</p>
   <label><input type="checkbox" id="useName" checked><span>Name</span><input type="text" id="name"></label>
   <label><input type="checkbox" id="useTitle" checked><span>Job title</span><input type="text" id="title"></label>
   <label><input type="checkbox" id="useDept" checked><span>Department</span><input type="text" id="dept"></label>
@@ -22,6 +24,7 @@
   <label><input type="checkbox" id="usePhone" checked><span>Telephone (T)</span><input type="text" id="phone"></label>
   <label><input type="checkbox" id="useMobile"><span>Mobile (M)</span><input type="text" id="mobile"></label>
   <label><span>Location</span><select id="location"></select></label>
+  <div id="campusInfo" style="font-size:11px;color:#555;margin:0 0 10px 96px;white-space:pre-line"></div>
 
   <b>New emails (long)</b>
   <div class="preview" id="longPreview"></div>
@@ -29,8 +32,10 @@
   <div class="preview" id="shortPreview"></div>
 
   <button id="save">Save for new emails</button>
+  <button id="copy">Copy signature</button>
   <button id="insert">Insert into this message</button>
   <div id="status"></div>
+  <div id="savedInfo" style="margin-top:6px;font-size:11px;color:#555;white-space:pre-line"></div>
 
   <script type="text/javascript" src="taskpane.js"></script>
 </body>

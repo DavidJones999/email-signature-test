@@ -1,0 +1,45 @@
+{
+  "_help": "One entry per campus. 'gps' is shown first, then each 'lines' entry on its own line. Edit here; no code change needed.",
+  "campuses": [
+    {
+      "name": "Century City Campus",
+      "gps": "33°53'05.5\" S 18°31'04.9\" E",
+      "lines": [
+        "64 Century Boulevard, Century City, Cape Town, 7441",
+        "Century City, Cape Town, 7441"
+      ]
+    },
+    {
+      "name": "Johannesburg Campus",
+      "gps": "26°12'65.4\" S 28°2'30.8\" E",
+      "lines": [
+        "60 Main Street, Johannesburg",
+        "PO Box 12451, Die Boord, Stellenbosch 7613"
+      ]
+    },
+    {
+      "name": "MRF Umhlanga",
+      "gps": "29°44'14.5\" S 31°03'36.3\" E",
+      "lines": [
+        "19 Crewkerne Place, Corner of Keynsham Drive & Umhlanga Rocks Drive, Umhlanga, Durban",
+        "19 Crewkerne Place, Corner of Keynsham Drive & Umhlanga Rocks Drive, Umhlanga, Durban, 4320"
+      ]
+    },
+    {
+      "name": "Sandton Campus",
+      "gps": "26°6'20.271\" S 28°3'21.218\" E",
+      "lines": [
+        "142 West St, Sandown, Sandton",
+        "Sandown Johannesburg 2196 P.O. Box 782699, Sandton"
+      ]
+    },
+    {
+      "name": "Stellenbosch Campus",
+      "gps": "33°57'54.7\" S 18°49'50.9\" E",
+      "lines": [
+        "5 Neutron Road, Techno Park, Stellenbosch 7600",
+        "PO Box 12451, Die Boord, Stellenbosch 7613"
+      ]
+    }
+  ]
+}
